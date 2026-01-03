@@ -1,0 +1,8 @@
+{
+  "name": "PULSE Premium Fitness Ecosystem",
+  "description": "A comprehensive fitness management platform for gym owners and trainers. Features testimonial management, event scheduling, location mapping, and an AI-powered workout tracker for clients.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
